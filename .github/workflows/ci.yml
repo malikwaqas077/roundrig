@@ -1,0 +1,48 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv python install 3.12
+      - run: uv sync --group dev
+      - run: uv run ruff check .
+      - run: uv run pytest --cov=roundrig --cov-report=term-missing
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+      - run: npx tsc -b
+      - run: npm test
+      - run: npm run build
+  e2e:
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: cd backend && uv python install 3.12 && uv sync
+      - run: cd frontend && npm ci && npm run build && npx playwright install --with-deps chromium
+      - run: cd backend && (uv run uvicorn roundrig.api:app --port 8518 &) && sleep 25
+      - run: cd frontend && npx playwright test --trace off
+  docker:
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t roundrig .
+      - run: docker run -d --name app -p 8518:8518 roundrig && sleep 15
+      - name: SUMO and the learnt driver work inside the image
+        run: |
+          for kind in twin junction; do
+            curl -sf -X POST localhost:8518/roundrig/api/runs -H 'content-type: application/json' -d "{\"kind\":\"$kind\"}" | head -c 300 || { docker logs app; exit 1; }
+          done

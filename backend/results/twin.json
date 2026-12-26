@@ -1,0 +1,241 @@
+{
+ "check": {
+  "car": {
+   "n": 166,
+   "gap": 8.08,
+   "next_5": 1.8,
+   "next_50": 4.4
+  },
+  "heavy": {
+   "n": 58,
+   "gap": 8.27,
+   "next_5": 2.8,
+   "next_50": 5.0
+  },
+  "collisions": 1,
+  "delay": 48.8
+ },
+ "hours": [
+  {
+   "hour": 7,
+   "car": 4.5,
+   "heavy": 6.6,
+   "trucks": 158,
+   "collisions": 2
+  },
+  {
+   "hour": 8,
+   "car": 5.2,
+   "heavy": 8.4,
+   "trucks": 205,
+   "collisions": 1
+  },
+  {
+   "hour": 9,
+   "car": 4.0,
+   "heavy": 6.8,
+   "trucks": 103,
+   "collisions": 0
+  },
+  {
+   "hour": 10,
+   "car": 4.1,
+   "heavy": 6.5,
+   "trucks": 94,
+   "collisions": 0
+  },
+  {
+   "hour": 11,
+   "car": 4.2,
+   "heavy": 6.2,
+   "trucks": 124,
+   "collisions": 0
+  },
+  {
+   "hour": 12,
+   "car": 4.5,
+   "heavy": 7.7,
+   "trucks": 120,
+   "collisions": 0
+  },
+  {
+   "hour": 13,
+   "car": 4.5,
+   "heavy": 7.2,
+   "trucks": 143,
+   "collisions": 0
+  },
+  {
+   "hour": 14,
+   "car": 4.8,
+   "heavy": 7.5,
+   "trucks": 134,
+   "collisions": 0
+  },
+  {
+   "hour": 15,
+   "car": 5.3,
+   "heavy": 8.7,
+   "trucks": 149,
+   "collisions": 0
+  },
+  {
+   "hour": 16,
+   "car": 5.0,
+   "heavy": 7.2,
+   "trucks": 167,
+   "collisions": 0
+  },
+  {
+   "hour": 17,
+   "car": 6.8,
+   "heavy": 11.1,
+   "trucks": 125,
+   "collisions": 1
+  },
+  {
+   "hour": 18,
+   "car": 4.8,
+   "heavy": 7.2,
+   "trucks": 87,
+   "collisions": 0
+  }
+ ],
+ "yielding": {
+  "car": {
+   "minor": 0.3,
+   "tau": 1.0,
+   "impatience": 0.4
+  },
+  "heavy": {
+   "minor": 0.7,
+   "tau": 1.4,
+   "impatience": 0.4
+  }
+ },
+ "real_gap": 4.45,
+ "real_next": 4.3,
+ "real_next_5": 1.8,
+ "calibration": [
+  {
+   "minor": 0.3,
+   "impatience": 0.0,
+   "result": {
+    "car": {
+     "n": 134,
+     "gap": 8.65,
+     "next_5": 2.2,
+     "next_50": 4.6
+    },
+    "heavy": {
+     "n": 56,
+     "gap": 10.04,
+     "next_5": 3.2,
+     "next_50": 5.5
+    },
+    "collisions": 0,
+    "delay": 90.4
+   }
+  },
+  {
+   "minor": 0.3,
+   "impatience": 0.4,
+   "result": {
+    "car": {
+     "n": 153,
+     "gap": 8.3,
+     "next_5": 2.0,
+     "next_50": 4.2
+    },
+    "heavy": {
+     "n": 48,
+     "gap": 9.89,
+     "next_5": 2.8,
+     "next_50": 5.2
+    },
+    "collisions": 3,
+    "delay": 115.8
+   }
+  },
+  {
+   "minor": 0.3,
+   "impatience": 0.8,
+   "result": {
+    "car": {
+     "n": 160,
+     "gap": 7.57,
+     "next_5": 1.8,
+     "next_50": 4.0
+    },
+    "heavy": {
+     "n": 50,
+     "gap": 10.1,
+     "next_5": 2.67,
+     "next_50": 5.2
+    },
+    "collisions": 11,
+    "delay": 92.7
+   }
+  },
+  {
+   "minor": 1.0,
+   "impatience": 0.0,
+   "result": {
+    "car": {
+     "n": 159,
+     "gap": 8.22,
+     "next_5": 2.4,
+     "next_50": 4.6
+    },
+    "heavy": {
+     "n": 52,
+     "gap": 10.47,
+     "next_5": 3.2,
+     "next_50": 5.6
+    },
+    "collisions": 0,
+    "delay": 113.6
+   }
+  },
+  {
+   "minor": 1.0,
+   "impatience": 0.4,
+   "result": {
+    "car": {
+     "n": 163,
+     "gap": 7.56,
+     "next_5": 2.2,
+     "next_50": 4.6
+    },
+    "heavy": {
+     "n": 60,
+     "gap": 9.78,
+     "next_5": 2.8,
+     "next_50": 5.4
+    },
+    "collisions": 2,
+    "delay": 116.8
+   }
+  },
+  {
+   "minor": 1.0,
+   "impatience": 0.8,
+   "result": {
+    "car": {
+     "n": 140,
+     "gap": 7.13,
+     "next_5": 1.8,
+     "next_50": 4.0
+    },
+    "heavy": {
+     "n": 38,
+     "gap": 8.67,
+     "next_5": 2.71,
+     "next_50": 5.1
+    },
+    "collisions": 0,
+    "delay": 115.4
+   }
+  }
+ ]
+}

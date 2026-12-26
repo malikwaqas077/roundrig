@@ -1,0 +1,331 @@
+{
+ "human": {
+  "name": "Human model",
+  "car_gap": 5.43,
+  "heavy_gap": 6.98,
+  "follow": 2.42,
+  "car_next": [
+   1.6,
+   2.48,
+   3.88,
+   5.78,
+   7.54
+  ],
+  "crashes": 2,
+  "entries": 27850,
+  "journey_car": 25.22,
+  "journey_heavy": 29.72,
+  "hard": 9.9,
+  "close": 0.8
+ },
+ "learnt": {
+  "name": "Learnt driver",
+  "car_gap": 5.07,
+  "heavy_gap": 6.81,
+  "follow": 2.45,
+  "car_next": [
+   1.2,
+   2.08,
+   3.42,
+   5.44,
+   7.4
+  ],
+  "crashes": 94,
+  "entries": 27861,
+  "journey_car": 24.87,
+  "journey_heavy": 29.11,
+  "hard": 11.8,
+  "close": 5.19
+ },
+ "guarded": {
+  "name": "Learnt driver with the safety rule",
+  "car_gap": 5.42,
+  "heavy_gap": 6.96,
+  "follow": 2.41,
+  "car_next": [
+   1.6,
+   2.44,
+   3.82,
+   5.66,
+   7.56
+  ],
+  "crashes": 4,
+  "entries": 27979,
+  "journey_car": 25.29,
+  "journey_heavy": 29.69,
+  "hard": 9.7,
+  "close": 1.08
+ },
+ "variants": [
+  {
+   "name": "Learnt, without the real-gap term",
+   "car_gap": 5.2,
+   "heavy_gap": 6.81,
+   "follow": 2.5,
+   "car_next": [
+    1.2,
+    2.08,
+    3.47,
+    5.33,
+    7.44
+   ],
+   "crashes": 80,
+   "entries": 27910,
+   "journey_car": 25.14,
+   "journey_heavy": 29.06,
+   "hard": 17.3,
+   "close": 6.74
+  },
+  {
+   "name": "Learnt, trained only for itself",
+   "car_gap": 5.19,
+   "heavy_gap": 6.92,
+   "follow": 2.45,
+   "car_next": [
+    1.2,
+    2.08,
+    3.52,
+    5.38,
+    7.44
+   ],
+   "crashes": 50,
+   "entries": 28000,
+   "journey_car": 24.87,
+   "journey_heavy": 29.02,
+   "hard": 10.5,
+   "close": 5.19
+  }
+ ],
+ "courtesy": [
+  {
+   "name": "Learnt driver",
+   "car_gap": 4.96,
+   "heavy_gap": 6.92,
+   "follow": 2.46,
+   "car_next": [
+    1.2,
+    2.08,
+    3.48,
+    5.37,
+    7.44
+   ],
+   "crashes": 152,
+   "entries": 27896,
+   "journey_car": 24.81,
+   "journey_heavy": 29.24,
+   "hard": 13.4,
+   "close": 6.25,
+   "degrees": 0
+  },
+  {
+   "name": "Learnt driver",
+   "car_gap": 5.07,
+   "heavy_gap": 6.81,
+   "follow": 2.45,
+   "car_next": [
+    1.2,
+    2.08,
+    3.42,
+    5.44,
+    7.4
+   ],
+   "crashes": 94,
+   "entries": 27861,
+   "journey_car": 24.87,
+   "journey_heavy": 29.11,
+   "hard": 11.8,
+   "close": 5.19,
+   "degrees": 20
+  },
+  {
+   "name": "Learnt driver",
+   "car_gap": 5.15,
+   "heavy_gap": 6.8,
+   "follow": 2.44,
+   "car_next": [
+    1.26,
+    2.08,
+    3.46,
+    5.42,
+    7.44
+   ],
+   "crashes": 46,
+   "entries": 27922,
+   "journey_car": 24.89,
+   "journey_heavy": 29.13,
+   "hard": 10.0,
+   "close": 3.97,
+   "degrees": 45
+  }
+ ],
+ "curve": [
+  {
+   "minutes": 0.69,
+   "crashes": 56.76
+  },
+  {
+   "minutes": 1.59,
+   "crashes": 39.14
+  },
+  {
+   "minutes": 2.37,
+   "crashes": 22.03
+  },
+  {
+   "minutes": 2.98,
+   "crashes": 22.14
+  },
+  {
+   "minutes": 3.58,
+   "crashes": 14.06
+  },
+  {
+   "minutes": 4.09,
+   "crashes": 7.59
+  },
+  {
+   "minutes": 4.68,
+   "crashes": 4.16
+  },
+  {
+   "minutes": 5.98,
+   "crashes": 8.92
+  },
+  {
+   "minutes": 7.11,
+   "crashes": 11.47
+  },
+  {
+   "minutes": 9.03,
+   "crashes": 7.29
+  },
+  {
+   "minutes": 11.0,
+   "crashes": 6.67
+  },
+  {
+   "minutes": 11.65,
+   "crashes": 4.38
+  },
+  {
+   "minutes": 12.21,
+   "crashes": 4.24
+  },
+  {
+   "minutes": 12.68,
+   "crashes": 2.11
+  },
+  {
+   "minutes": 13.18,
+   "crashes": 2.64
+  },
+  {
+   "minutes": 14.88,
+   "crashes": 4.46
+  },
+  {
+   "minutes": 17.41,
+   "crashes": 5.08
+  },
+  {
+   "minutes": 20.36,
+   "crashes": 2.13
+  },
+  {
+   "minutes": 23.02,
+   "crashes": 3.93
+  },
+  {
+   "minutes": 25.05,
+   "crashes": 2.89
+  },
+  {
+   "minutes": 26.5,
+   "crashes": 1.13
+  },
+  {
+   "minutes": 27.78,
+   "crashes": 0.81
+  },
+  {
+   "minutes": 29.33,
+   "crashes": 1.76
+  },
+  {
+   "minutes": 29.97,
+   "crashes": 0.62
+  },
+  {
+   "minutes": 30.51,
+   "crashes": 1.87
+  },
+  {
+   "minutes": 31.14,
+   "crashes": 3.77
+  },
+  {
+   "minutes": 31.73,
+   "crashes": 2.03
+  },
+  {
+   "minutes": 32.28,
+   "crashes": 2.49
+  },
+  {
+   "minutes": 32.72,
+   "crashes": 1.32
+  },
+  {
+   "minutes": 33.18,
+   "crashes": 2.0
+  },
+  {
+   "minutes": 33.76,
+   "crashes": 3.46
+  },
+  {
+   "minutes": 34.32,
+   "crashes": 4.47
+  },
+  {
+   "minutes": 34.91,
+   "crashes": 2.91
+  },
+  {
+   "minutes": 35.49,
+   "crashes": 2.61
+  },
+  {
+   "minutes": 36.04,
+   "crashes": 1.61
+  },
+  {
+   "minutes": 36.52,
+   "crashes": 1.08
+  },
+  {
+   "minutes": 36.98,
+   "crashes": 2.03
+  },
+  {
+   "minutes": 37.51,
+   "crashes": 3.53
+  },
+  {
+   "minutes": 38.07,
+   "crashes": 3.35
+  },
+  {
+   "minutes": 38.62,
+   "crashes": 2.67
+  },
+  {
+   "minutes": 39.22,
+   "crashes": 2.17
+  },
+  {
+   "minutes": 39.78,
+   "crashes": 2.47
+  }
+ ]
+}

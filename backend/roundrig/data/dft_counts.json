@@ -1,0 +1,384 @@
+{
+ "source": "Department for Transport, Road traffic statistics, raw counts (Open Government Licence v3.0)",
+ "url": "https://roadtraffic.dft.gov.uk",
+ "arms": {
+  "a14": {
+   "count_point": 99809,
+   "date": "2018-05-22",
+   "hours": {
+    "18": {
+     "in": {
+      "all": 309,
+      "artic": 42
+     },
+     "out": {
+      "all": 430,
+      "artic": 65
+     }
+    },
+    "13": {
+     "in": {
+      "all": 351,
+      "artic": 109
+     },
+     "out": {
+      "all": 360,
+      "artic": 67
+     }
+    },
+    "8": {
+     "out": {
+      "all": 329,
+      "artic": 122
+     },
+     "in": {
+      "all": 525,
+      "artic": 39
+     }
+    },
+    "9": {
+     "out": {
+      "all": 229,
+      "artic": 72
+     },
+     "in": {
+      "all": 320,
+      "artic": 47
+     }
+    },
+    "15": {
+     "out": {
+      "all": 450,
+      "artic": 90
+     },
+     "in": {
+      "all": 306,
+      "artic": 95
+     }
+    },
+    "7": {
+     "in": {
+      "all": 382,
+      "artic": 61
+     },
+     "out": {
+      "all": 303,
+      "artic": 111
+     }
+    },
+    "12": {
+     "in": {
+      "all": 335,
+      "artic": 86
+     },
+     "out": {
+      "all": 355,
+      "artic": 81
+     }
+    },
+    "14": {
+     "in": {
+      "all": 291,
+      "artic": 73
+     },
+     "out": {
+      "all": 389,
+      "artic": 94
+     }
+    },
+    "10": {
+     "out": {
+      "all": 248,
+      "artic": 64
+     },
+     "in": {
+      "all": 277,
+      "artic": 71
+     }
+    },
+    "16": {
+     "in": {
+      "all": 275,
+      "artic": 58
+     },
+     "out": {
+      "all": 504,
+      "artic": 90
+     }
+    },
+    "17": {
+     "out": {
+      "all": 727,
+      "artic": 75
+     },
+     "in": {
+      "all": 335,
+      "artic": 59
+     }
+    },
+    "11": {
+     "in": {
+      "all": 286,
+      "artic": 66
+     },
+     "out": {
+      "all": 300,
+      "artic": 84
+     }
+    }
+   }
+  },
+  "walton": {
+   "count_point": 99811,
+   "date": "2021-07-16",
+   "hours": {
+    "10": {
+     "in": {
+      "all": 144,
+      "artic": 36
+     },
+     "out": {
+      "all": 142,
+      "artic": 39
+     }
+    },
+    "12": {
+     "in": {
+      "all": 246,
+      "artic": 58
+     },
+     "out": {
+      "all": 232,
+      "artic": 52
+     }
+    },
+    "17": {
+     "out": {
+      "all": 260,
+      "artic": 47
+     },
+     "in": {
+      "all": 269,
+      "artic": 56
+     }
+    },
+    "9": {
+     "out": {
+      "all": 136,
+      "artic": 37
+     },
+     "in": {
+      "all": 149,
+      "artic": 37
+     }
+    },
+    "18": {
+     "in": {
+      "all": 223,
+      "artic": 44
+     },
+     "out": {
+      "all": 203,
+      "artic": 30
+     }
+    },
+    "14": {
+     "in": {
+      "all": 207,
+      "artic": 68
+     },
+     "out": {
+      "all": 209,
+      "artic": 70
+     }
+    },
+    "15": {
+     "in": {
+      "all": 199,
+      "artic": 63
+     },
+     "out": {
+      "all": 204,
+      "artic": 75
+     }
+    },
+    "8": {
+     "in": {
+      "all": 174,
+      "artic": 44
+     },
+     "out": {
+      "all": 187,
+      "artic": 43
+     }
+    },
+    "16": {
+     "out": {
+      "all": 228,
+      "artic": 79
+     },
+     "in": {
+      "all": 255,
+      "artic": 66
+     }
+    },
+    "13": {
+     "in": {
+      "all": 236,
+      "artic": 49
+     },
+     "out": {
+      "all": 267,
+      "artic": 68
+     }
+    },
+    "11": {
+     "out": {
+      "all": 179,
+      "artic": 50
+     },
+     "in": {
+      "all": 179,
+      "artic": 52
+     }
+    },
+    "7": {
+     "out": {
+      "all": 180,
+      "artic": 49
+     },
+     "in": {
+      "all": 149,
+      "artic": 52
+     }
+    }
+   }
+  },
+  "beach": {
+   "count_point": 99812,
+   "date": "2018-10-08",
+   "hours": {
+    "14": {
+     "out": {
+      "all": 290,
+      "artic": 3
+     },
+     "in": {
+      "all": 242,
+      "artic": 7
+     }
+    },
+    "13": {
+     "in": {
+      "all": 343,
+      "artic": 3
+     },
+     "out": {
+      "all": 341,
+      "artic": 5
+     }
+    },
+    "16": {
+     "out": {
+      "all": 286,
+      "artic": 3
+     },
+     "in": {
+      "all": 304,
+      "artic": 6
+     }
+    },
+    "8": {
+     "in": {
+      "all": 317,
+      "artic": 6
+     },
+     "out": {
+      "all": 271,
+      "artic": 9
+     }
+    },
+    "7": {
+     "in": {
+      "all": 164,
+      "artic": 6
+     },
+     "out": {
+      "all": 233,
+      "artic": 0
+     }
+    },
+    "11": {
+     "out": {
+      "all": 208,
+      "artic": 4
+     },
+     "in": {
+      "all": 257,
+      "artic": 5
+     }
+    },
+    "12": {
+     "in": {
+      "all": 358,
+      "artic": 4
+     },
+     "out": {
+      "all": 369,
+      "artic": 3
+     }
+    },
+    "15": {
+     "out": {
+      "all": 325,
+      "artic": 7
+     },
+     "in": {
+      "all": 261,
+      "artic": 8
+     }
+    },
+    "17": {
+     "out": {
+      "all": 381,
+      "artic": 5
+     },
+     "in": {
+      "all": 468,
+      "artic": 11
+     }
+    },
+    "9": {
+     "in": {
+      "all": 245,
+      "artic": 5
+     },
+     "out": {
+      "all": 240,
+      "artic": 7
+     }
+    },
+    "18": {
+     "out": {
+      "all": 267,
+      "artic": 1
+     },
+     "in": {
+      "all": 291,
+      "artic": 2
+     }
+    },
+    "10": {
+     "in": {
+      "all": 229,
+      "artic": 3
+     },
+     "out": {
+      "all": 221,
+      "artic": 8
+     }
+    }
+   }
+  }
+ }
+}

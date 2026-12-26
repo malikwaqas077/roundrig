@@ -1,0 +1,5 @@
+services:
+  roundrig:
+    build: .
+    ports: ["8518:8518"]
+    restart: unless-stopped
